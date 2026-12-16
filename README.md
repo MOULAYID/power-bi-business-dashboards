@@ -4,10 +4,10 @@ Four interactive Power BI reports built with synthetic business data. Each proje
 
 | Report | What it helps you explore | 2026 source-data benchmark |
 |---|---|---|
-| [Finance Performance](reports/finance/) | Revenue, operating profit, and budget variance across departments and regions. Three pages cover the main dashboard, the executive overview, and cost drivers. | $44.49M revenue and $10.06M operating profit |
-| [HR Analytics](reports/hr/) | Year-end headcount, salary, tenure, overtime, hiring, and exits by department and location. | 626 active employees at year-end and 245 hires |
-| [Marketing Performance](reports/marketing/) | Campaign revenue, ad spend, conversions, ROAS, and cost per click by channel and region. | $1.57M attributed revenue and 3.02× ROAS |
-| [Supply Chain Performance](reports/supply-chain/) | Delivery reliability and landed cost by supplier, region, and transport mode. Includes an executive summary and a supplier scorecard. | 1,260 shipments and 49.29% on-time in-full delivery |
+| [Finance Performance](reports/finance/README.md) | Revenue, operating profit, and budget variance across departments and regions. Three pages cover the main dashboard, the executive overview, and cost drivers. | $44.49M revenue and $10.06M operating profit |
+| [HR Analytics](reports/hr/README.md) | Year-end headcount, salary, tenure, overtime, hiring, and exits by department and location. | 626 active employees at year-end and 245 hires |
+| [Marketing Performance](reports/marketing/README.md) | Campaign revenue, ad spend, conversions, ROAS, and cost per click by channel and region. | $1.57M attributed revenue and 3.02× ROAS |
+| [Supply Chain Performance](reports/supply-chain/README.md) | Delivery reliability and landed cost by supplier, region, and transport mode. Includes an executive summary and a supplier scorecard. | 1,260 shipments and 49.29% on-time in-full delivery |
 
 ## Dashboard previews
 
