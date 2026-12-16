@@ -1,5 +1,12 @@
 # Power BI Dashboard Portfolio
 
+## What the projects demonstrate
+
+- **Finance** models actuals and budget at the same grain and uses a star schema for period and department filtering.
+- **HR** distinguishes month-end headcount from hires and exits counted over a period.
+- **Marketing** calculates efficiency metrics from aggregate spend, revenue, and click counts.
+- **Supply Chain** defines on-time in-full delivery as both conditions met on the same shipment.
+
 Four interactive Power BI reports built with synthetic business data. Each project includes its report pages, semantic model, Power Query data import, and DAX measures. The datasets cover 2024–2026. Currency values are in USD.
 
 | Report | What it helps you explore | 2026 source-data benchmark |
