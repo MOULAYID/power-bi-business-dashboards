@@ -1,0 +1,5 @@
+**/.pbi/
+*.pbix
+*.abf
+__pycache__/
+Thumbs.db

@@ -1,0 +1,18 @@
+// Source-data benchmarks for 2026. Rates are decimals.
+// Revenue = 44486396.44000000
+// Operating Expenses = 34424753.82000000
+// Operating Profit = 10061642.62000000
+// Operating Margin % = 0.22617347
+// Operating Profit Budget Variance = 106237.21000000
+
+EVALUATE
+CALCULATETABLE(
+    ROW(
+        "Revenue", [Revenue],
+        "Operating Expenses", [Operating Expenses],
+        "Operating Profit", [Operating Profit],
+        "Operating Margin %", [Operating Margin %],
+        "Operating Profit Budget Variance", [Operating Profit Budget Variance]
+    ),
+    'Calendar'[Year] = 2026
+)

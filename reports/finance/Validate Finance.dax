@@ -1,0 +1,36 @@
+// Compare the results with the expected values in README.md.
+EVALUATE
+SUMMARIZECOLUMNS(
+    'Calendar'[Year],
+    "Revenue", [Revenue],
+    "Operating Expenses", [Operating Expenses],
+    "Operating Profit", [Operating Profit],
+    "Operating Margin", [Operating Margin %],
+    "Revenue PY", [Revenue PY],
+    "Revenue YoY", [Revenue YoY %],
+    "Expenses YoY", [Operating Expenses YoY %],
+    "Profit YoY", [Operating Profit YoY %],
+    "Profit Budget Variance", [Operating Profit Budget Variance]
+)
+ORDER BY 'Calendar'[Year]
+
+EVALUATE
+CALCULATETABLE(
+    ROW(
+        "Revenue", [Revenue],
+        "Operating Expenses", [Operating Expenses],
+        "Operating Profit", [Operating Profit],
+        "Revenue PY", [Revenue PY]
+    ),
+    'Calendar'[Year] = 2026,
+    'Calendar'[Quarter] = "Q1",
+    'Department'[Department] = "Sales",
+    'Region'[Region] = "West"
+)
+
+EVALUATE
+CALCULATETABLE(
+    ROW("Revenue", [Revenue], "Revenue PY", [Revenue PY]),
+    'Calendar'[Year] = 2026,
+    'Calendar'[MonthNumber] IN {1, 3}
+)

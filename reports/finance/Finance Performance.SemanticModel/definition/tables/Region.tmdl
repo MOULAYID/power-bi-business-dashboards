@@ -1,0 +1,22 @@
+table 'Region'
+
+	column RegionKey
+		dataType: int64
+		sourceColumn: RegionKey
+		summarizeBy: none
+		isHidden
+
+	column Region
+		dataType: string
+		sourceColumn: Region
+		summarizeBy: none
+
+	partition 'Region' = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAAC/wtKTc/Mz/NOrdQJArN4uQx1XBOLS3i5jHT88otKMni5jHWC80tBDBOd8FSQDAATYL2QNAAAAA==", BinaryEncoding.Base64), Compression.GZip), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"RegionKey", Int64.Type}, {"Region", type text}}, "en-US")
+			in
+			    Typed

@@ -1,0 +1,18 @@
+// Source-data benchmarks for 2026. Rates are decimals.
+// Attributed Revenue = 1567848
+// Ad Spend = 519869
+// Total Conversions = 25433
+// ROAS = 3.01585207
+// Cost per Click = 0.87265583
+
+EVALUATE
+CALCULATETABLE(
+    ROW(
+        "Attributed Revenue", [Attributed Revenue],
+        "Ad Spend", [Ad Spend],
+        "Total Conversions", [Total Conversions],
+        "ROAS", [ROAS],
+        "Cost per Click", [Cost per Click]
+    ),
+    'Data'[Year] = "2026"
+)

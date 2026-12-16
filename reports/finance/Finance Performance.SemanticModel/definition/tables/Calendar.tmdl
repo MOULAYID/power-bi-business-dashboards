@@ -1,0 +1,58 @@
+table 'Calendar'
+
+	column Date
+		dataType: dateTime
+		sourceColumn: Date
+		summarizeBy: none
+		formatString: yyyy-MM-dd
+
+	column Year
+		dataType: int64
+		sourceColumn: Year
+		summarizeBy: none
+
+	column Quarter
+		dataType: string
+		sourceColumn: Quarter
+		summarizeBy: none
+		sortByColumn: QuarterNumber
+
+	column QuarterNumber
+		dataType: int64
+		sourceColumn: QuarterNumber
+		summarizeBy: none
+		isHidden
+
+	column Month
+		dataType: string
+		sourceColumn: Month
+		summarizeBy: none
+		sortByColumn: MonthNumber
+
+	column MonthNumber
+		dataType: int64
+		sourceColumn: MonthNumber
+		summarizeBy: none
+		isHidden
+
+	column YearMonth
+		dataType: string
+		sourceColumn: YearMonth
+		summarizeBy: none
+		sortByColumn: MonthIndex
+
+	column MonthIndex
+		dataType: int64
+		sourceColumn: MonthIndex
+		summarizeBy: none
+		isHidden
+
+	partition 'Calendar' = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(Binary.Decompress(Binary.FromText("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", BinaryEncoding.Base64), Compression.GZip), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"Date", type date}, {"Year", Int64.Type}, {"Quarter", type text}, {"QuarterNumber", Int64.Type}, {"Month", type text}, {"MonthNumber", Int64.Type}, {"YearMonth", type text}, {"MonthIndex", Int64.Type}}, "en-US")
+			in
+			    Typed

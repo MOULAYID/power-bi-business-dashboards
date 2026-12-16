@@ -1,0 +1,20 @@
+// Source-data benchmarks for 2026. Rates are decimals.
+// Headcount = 626
+// Average Salary = 81546.08306709
+// Average Tenure (Years) = 1.39949414
+// Average Overtime (Hours) = 7
+// Hires = 245
+// Exits = 76
+
+EVALUATE
+CALCULATETABLE(
+    ROW(
+        "Headcount", [Headcount],
+        "Average Salary", [Average Salary],
+        "Average Tenure (Years)", [Average Tenure (Years)],
+        "Average Overtime (Hours)", [Average Overtime (Hours)],
+        "Hires", [Hires],
+        "Exits", [Exits]
+    ),
+    'Data'[Year] = "2026"
+)

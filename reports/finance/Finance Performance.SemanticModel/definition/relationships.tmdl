@@ -1,0 +1,15 @@
+relationship 20ff782a-7ac1-4f11-8291-5a8d7e3b0241
+	fromColumn: Finance.PostingMonth
+	toColumn: Calendar.Date
+
+relationship 20ff782a-7ac1-4f11-8291-5a8d7e3b0242
+	fromColumn: Finance.DepartmentKey
+	toColumn: Department.DepartmentKey
+
+relationship 20ff782a-7ac1-4f11-8291-5a8d7e3b0243
+	fromColumn: Finance.RegionKey
+	toColumn: Region.RegionKey
+
+relationship 20ff782a-7ac1-4f11-8291-5a8d7e3b0244
+	fromColumn: Finance.AccountKey
+	toColumn: Account.AccountKey

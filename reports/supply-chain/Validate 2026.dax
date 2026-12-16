@@ -1,0 +1,18 @@
+// Source-data benchmarks for 2026. Rates are decimals.
+// Shipment Count = 1260
+// Total Landed Cost = 11917827
+// OTIF Rate = 0.49285714
+// On-Time Rate = 0.55317460
+// In-Full Rate = 0.89047619
+
+EVALUATE
+CALCULATETABLE(
+    ROW(
+        "Shipment Count", [Shipment Count],
+        "Total Landed Cost", [Total Landed Cost],
+        "OTIF Rate", [OTIF Rate],
+        "On-Time Rate", [On-Time Rate],
+        "In-Full Rate", [In-Full Rate]
+    ),
+    'Data'[Year] = "2026"
+)

@@ -1,0 +1,27 @@
+table 'Account'
+
+	column AccountKey
+		dataType: int64
+		sourceColumn: AccountKey
+		summarizeBy: none
+		isHidden
+
+	column Account
+		dataType: string
+		sourceColumn: Account
+		summarizeBy: none
+
+	column AccountGroup
+		dataType: string
+		sourceColumn: AccountGroup
+		summarizeBy: none
+
+	partition 'Account' = m
+		mode: import
+		source =
+			let
+			    Source = Csv.Document(Binary.Decompress(Binary.FromText("H4sIAAAAAAAC/3NMTs4vzSvxTq3UcYQwYbR7UX5pAS+XiaGBgU5AUX5KaXKJQlBqWWpeaaoOlAbKGgFlg1OLyjKTUzFlTUF6XTKLUoFanfOLS4p1XCsKUvOKQVIgjQGJlUX5OTlIosZAUf+SjNQiBf+C1KLEksy8dHSdANGl3WSyAAAA", BinaryEncoding.Base64), Compression.GZip), [Delimiter = ",", Encoding = 65001, QuoteStyle = QuoteStyle.Csv]),
+			    Headers = Table.PromoteHeaders(Source, [PromoteAllScalars = true]),
+			    Typed = Table.TransformColumnTypes(Headers, {{"AccountKey", Int64.Type}, {"Account", type text}, {"AccountGroup", type text}}, "en-US")
+			in
+			    Typed
