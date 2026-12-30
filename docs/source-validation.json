@@ -1,0 +1,37 @@
+{
+  "source": "embedded synthetic TMDL partitions",
+  "checks": 21,
+  "status": "passed",
+  "desktop_results_compared": false,
+  "measures": {
+    "finance": {
+      "Revenue": "44486396.44",
+      "Operating Expenses": "34424753.82",
+      "Operating Profit": "10061642.62",
+      "Operating Margin %": "0.2261734693114648690119886905",
+      "Operating Profit Budget Variance": "106237.21"
+    },
+    "hr": {
+      "Headcount": "626",
+      "Average Salary": "81546.08306709265175718849840",
+      "Average Tenure (Years)": "1.399494142705005324813631522",
+      "Average Overtime (Hours)": "7",
+      "Hires": "245",
+      "Exits": "76"
+    },
+    "marketing": {
+      "Attributed Revenue": "1567848",
+      "Ad Spend": "519869",
+      "Total Conversions": "25433",
+      "ROAS": "3.015852070425434099744358675",
+      "Cost per Click": "0.8726558251025628974102448752"
+    },
+    "supply-chain": {
+      "Shipment Count": "1260",
+      "Total Landed Cost": "11917827",
+      "OTIF Rate": "0.4928571428571428571428571429",
+      "On-Time Rate": "0.5531746031746031746031746032",
+      "In-Full Rate": "0.8904761904761904761904761905"
+    }
+  }
+}

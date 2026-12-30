@@ -58,3 +58,13 @@ Open **DAX Query View**, paste the contents of the project's `Validate 2026.dax`
 - The `.SemanticModel` folder contains tables, Power Query imports, and DAX measures.
 
 Use **File → Save As → Power BI Desktop file (.pbix)** if you need a single-file copy. The repository excludes local caches and `.pbix` exports.
+
+## Reproducible validation
+
+```bash
+python scripts/validate_source.py --out docs/source-validation.json
+```
+
+All **21 source-derived benchmark checks** across the four embedded synthetic semantic models passed, including the OTIF row-level conjunction. The independent Python verifier decompresses TMDL partitions and recalculates financial measures, headcount, ratios and shipment KPIs. [Exact evidence](docs/source-validation.json).
+
+This is not a DAX engine. Live Power BI Desktop refresh, visual rendering and execution of DAX still require a Windows Desktop session. See the [Desktop validation checklist](docs/desktop-validation.md) for a repeatable comparison and evidence collection procedure.
